@@ -1,12 +1,4 @@
-"""
-LLM-based skill updater that generates new skills from failed trajectories.
-Uses Qwen via DashScope's OpenAI-compatible API for analysis.
 
-Required environment variables:
-    QWEN_API_KEY   DashScope API key
-    QWEN_BASE_URL  Optional OpenAI-compatible base URL
-    QWEN_MODEL     Optional model name override (default: qwen-max)
-"""
 import json
 import os
 import re
